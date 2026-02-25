@@ -1,0 +1,20 @@
+@reference "#globals.css";
+
+.navigation-menu {
+
+    @apply flex flex-col gap-2 w-fit; /*shadow-md shadow-gray-200 border-r-gray-300 border-r;*/
+
+    /* @variant dark {
+        @apply shadow-gray-950 border-r-gray-950;
+    } */
+
+    .link {
+        
+        @apply border-b-2 border-b-transparent p-1 w-full uppercase transition-all;
+
+        &.active {
+            @apply border-b-green-700;
+        }
+
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "Global": {
+        "hello": "Привіт",
+        "search": "Пошук",
+        "title": "Інвентар",
+        "products": "Продукти",
+        "orders": "Замовлення",
+        "images": {
+            "inventory-icon": "Зображення Інвентарю"
+        }
+    },
+    "Products": {
+        "filter-1": "Фільтр 1",
+        "filter-2": "Фільтр 2",
+        "picture": "Зображення",
+        "status": "Статус",
+        "guarantee": "Гарантія",
+        "quality": "Стан",
+        "price": "Ціна",
+        "group": "Група",
+        "owner": "Власник",
+        "order": "Замовлення",
+        "last-update": "Останнє оновлення",
+        "quality.new": "Новий",
+        "quality.used": "Б/В"
+    },
+    "Navigations": {
+        "products": "Товари",
+        "orders": "Прихід"
+    }
+}

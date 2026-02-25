@@ -1,0 +1,15 @@
+@reference "#globals.css";
+
+.input {
+    @apply w-full p-1 rounded-md shadow-inner shadow-gray-300 bg-gray-200 placeholder-gray-400;
+    @variant dark {
+        @apply shadow-gray-950 bg-gray-800 placeholder-gray-600;
+    }
+}
+
+.label {
+    @apply text-sm min-w-fit text-gray-400;
+    @variant dark {
+        @apply text-gray-400;
+    }
+}
