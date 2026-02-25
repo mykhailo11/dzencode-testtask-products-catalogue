@@ -1,0 +1,14 @@
+{
+    "navigation": {
+        "products": {
+            "key": "products",
+            "path": "/",
+            "skip": false
+        },
+        "orders": {
+            "key": "orders",
+            "path": "/orders",
+            "skip": false
+        }
+    }
+}

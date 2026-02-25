@@ -1,0 +1,13 @@
+@reference "#globals.css";
+
+.header {
+    @apply flex justify-center p-4;
+
+    & > div {
+        @apply -max-w-default grow flex;
+
+        .content {
+            @apply grow;
+        }
+    }
+}

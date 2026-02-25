@@ -1,0 +1,14 @@
+@reference "#globals.css";
+
+.topbar {
+    @apply flex flex-wrap gap-4 w-full items-center;
+
+    svg {
+        @apply drop-shadow-sm drop-shadow-gray-600 dark:drop-shadow-gray-950;
+        @variant hover {
+            circle {
+                @apply fill-accent-600;
+            }
+        }
+    }
+}

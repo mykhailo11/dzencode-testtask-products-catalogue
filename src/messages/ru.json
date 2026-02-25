@@ -1,0 +1,31 @@
+{
+    "Global": {
+        "hello": "Привет",
+        "search": "Поиск",
+        "title": "Инвентарь",
+        "products": "Продукты",
+        "orders": "Приходы",
+        "images": {
+            "inventory-icon": "Иконка Инвентаря"
+        }
+    },
+    "Products": {
+        "filter-1": "Фильтр 1",
+        "filter-2": "Фильтр 2",
+        "picture": "Изображение",
+        "status": "Статус",
+        "guarantee": "Гарантия",
+        "quality": "Состояние",
+        "price": "Цена",
+        "group": "Группа",
+        "owner": "Владелец",
+        "order": "Заказ",
+        "last-update": "Последнее обновление",
+        "quality.new": "Новый",
+        "quality.used": "Б/У"
+    },
+    "Navigations": {
+        "products": "Продукты",
+        "orders": "Приходы"
+    }
+}

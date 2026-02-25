@@ -1,0 +1,33 @@
+{
+    "Global": {
+        "hello": "Hello",
+        "search": "Search",
+        "title": "Inventory",
+        "products": "Products",
+        "orders": "Orders",
+        "images": {
+            "inventory-icon": "Inventory Icon"
+        },
+        "from": "From",
+        "to": "To"
+    },
+    "Products": {
+        "filter-1": "Filter 1",
+        "filter-2": "Filter 2",
+        "picture": "Picture",
+        "status": "Status",
+        "guarantee": "Guarantee",
+        "quality": "Quality",
+        "price": "Price",
+        "group": "Group",
+        "owner": "Owner",
+        "order": "Order",
+        "last-update": "Last Update",
+        "quality-new": "New",
+        "quality-used": "Used"
+    },
+    "Navigations": {
+        "products": "Products",
+        "orders": "Orders"
+    }
+}
